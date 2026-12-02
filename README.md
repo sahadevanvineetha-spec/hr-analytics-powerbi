@@ -34,5 +34,7 @@ A Power BI dashboard that shows which employees leave the company and why.
 Power BI, Power Query, DAX
 
 ## Data
-HR Analytics dataset from Kaggle.
+HR Analytics Dataset on Kaggle (uploaded by anshika2301): https://www.kaggle.com/datasets/anshika2301/hr-analytics-dataset
+
+License: Public Domain (CC0). The raw data file is not included. Please download it from the Kaggle link above.
 
